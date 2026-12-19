@@ -41,6 +41,10 @@ body_class: research-page
 
 1. Koichi Akabe, Shunsuke Kanda, Yusuke Oda, and Shinsuke Mori. Vaporetto: Efficient Japanese Tokenization Based on Improved Pointwise Linear Classification. 2024 (Preprint). [arXiv](https://arxiv.org/abs/2406.17185)
 
+### 査読なし国際会議
+
+1. Ichigo Endo, Junpeng Zhao, Shunsuke Kanda, Yuji Naraki, Koichi Akabe, and Yusuke Oda. Cierpa at the NTCIR-19 RegCom Task: Multimodal Retrieval and Few-shot Inference for Automated Compliance Assessment. In *Proceedings of the 19th NTCIR Conference on Evaluation of Information Access Technologies*, pp 602–609, 2026 [pdf](https://research.nii.ac.jp/ntcir/workshop/OnlineProceedings19/pdf/ntcir/02-NTCIR19-REGCOM-EndoI.pdf)
+
 ### 査読なし国内会議
 
 1. 解良 智紀, 楢木 悠士, 神田 峻介, ボイヤー 美紀子, 櫻田 幸子, 屋嘉比 潔, 小田 悠介. ESG評価における企業間の比較に有効な質問作成フレームワークの提案. 情報処理学会第269回自然言語処理研究発表会, 2026年9月.
